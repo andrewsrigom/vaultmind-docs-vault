@@ -6,4 +6,4 @@ Future source adapters could include manual upload, local folders, Obsidian, Not
 
 Future retrieval improvements could include frontmatter filters, tag filters, wiki link graph exploration, hybrid search, reranking, and stronger automated answer-quality evaluation.
 
-Product improvements could include visible chat history, background sync jobs, better screenshot-ready public walkthroughs, and optional internationalization with English and Brazilian Portuguese.
+Product improvements could include visible chat history, background sync jobs, sync progress for larger vaults, optional folder/path filters before sync, better screenshot-ready public walkthroughs, and optional internationalization with English and Brazilian Portuguese.
